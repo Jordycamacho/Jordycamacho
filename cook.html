@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07070B">
+    <meta name="description"
+        content="JNOB Cook — motor de cocina. El alimento se queda. La receta se ejecuta. Misma cuenta JNOB que Fit.">
+    <title>JNOB Cook — El alimento se queda. La receta se ejecuta.</title>
+    <link rel="icon" type="image/svg+xml" href="logos/cook/favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="theme-cook">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="cook.html" class="logo">
+                <img src="logos/cook/logo-with-icon.svg" alt="JNOB Cook">
+            </a>
+            <div class="product-switch" aria-label="Productos JNOB">
+                <a href="index.html">Fit</a>
+                <a href="cook.html" class="is-active" aria-current="page">Cook</a>
+            </div>
+            <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#features">Funciones</a>
+                <a href="#producto">Producto</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <a href="#producto" class="nav-cta">
+                <span>Ver producto</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </nav>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge soon">
+                    <span class="badge-dot"></span>
+                    <span>En desarrollo · misma cuenta JNOB</span>
+                </div>
+                <h1 class="hero-title">
+                    El alimento se queda. <span class="gradient-text">La receta se ejecuta.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    JNOB Cook no es un blog de recetas. Es el motor de cocina del ecosistema:
+                    despensa propia, pasos con timers en paralelo y packs que se quedan en tu biblioteca.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">Grafo</div>
+                        <div class="stat-label">Pasos, no una lista</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <div class="stat-number">Timers</div>
+                        <div class="stat-label">En paralelo, de verdad</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <div class="stat-number">Packs</div>
+                        <div class="stat-label">Se instalan y se quedan</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#producto" class="btn-primary">
+                        <span>Cómo va el producto</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="index.html" class="btn-secondary">
+                        <span>Ir a JNOB Fit</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-mockup-ui">
+                            <div class="mockup-greeting">JNOB COOK</div>
+                            <div class="mockup-header">Patatas al horno</div>
+                            <div class="mockup-card accent">
+                                <div class="mockup-card-title">Paso listo · 08:24</div>
+                                <div class="mockup-card-sub">Horno a 200 °C — timer en marcha</div>
+                            </div>
+                            <div class="mockup-card">
+                                <div class="mockup-card-title">Picar ajo</div>
+                                <div class="mockup-card-sub">Puede correr a la vez</div>
+                            </div>
+                            <div class="mockup-card">
+                                <div class="mockup-card-title">2 raciones</div>
+                                <div class="mockup-card-sub">Especias sin escalar</div>
+                            </div>
+                            <div class="mockup-nav">
+                                <span class="mockup-nav-item active">Recetas</span>
+                                <span class="mockup-nav-item">Despensa</span>
+                                <span class="mockup-nav-item">Packs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">El problema</span>
+                <h2>Las recetas se leen. En la cocina hace falta ejecutarlas.</h2>
+            </div>
+            <div class="comparison-grid">
+                <div class="comparison-side other-apps reveal">
+                    <div class="side-header">
+                        <h3>Apps de recetas</h3>
+                    </div>
+                    <ul class="comparison-list">
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <div>
+                                <strong>Texto para leer</strong>
+                                <span>Un scroll eterno mientras se quema el ajo</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <div>
+                                <strong>Ingredientes de usar y tirar</strong>
+                                <span>No se quedan en tu despensa para la próxima</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <div>
+                                <strong>Un solo timer</strong>
+                                <span>La pasta y el horno no esperan en fila</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <div>
+                                <strong>Fotos, no oficio</strong>
+                                <span>Inspiración sin sistema de ejecución</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="comparison-divider">
+                    <span>VS</span>
+                </div>
+                <div class="comparison-side jnob-cook reveal">
+                    <div class="side-header">
+                        <h3>JNOB Cook</h3>
+                    </div>
+                    <ul class="comparison-list">
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Sesión de cocina</strong>
+                                <span>Pasos listos, timers y avance como un workout</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>El alimento se queda</strong>
+                                <span>Catálogo, packs e ingredientes propios en tu despensa</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Timers en paralelo</strong>
+                                <span>El grafo decide qué puede correr a la vez</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <div>
+                                <strong>Misma cuenta JNOB</strong>
+                                <span>Login, diario y planes ya viven en Account</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">Funciones</span>
+                <h2>Lo que el motor ya sabe hacer</h2>
+                <p>El mismo ciclo que Fit: crear, empaquetar, ejecutar. Aquí el dominio es la cocina.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrap"><i class="fas fa-mortar-pestle"></i></div>
+                    <h3>Despensa</h3>
+                    <p>Alimentos con origen, forma y rol. Especias incluidas. Lo tuyo no se mezcla con el catálogo oficial.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrap"><i class="fas fa-sitemap"></i></div>
+                    <h3>Receta como grafo</h3>
+                    <p>Pasos enlazados, no una lista plana. Porciones base y objetivo; lo que no escala, no escala.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrap"><i class="fas fa-stopwatch"></i></div>
+                    <h3>Ejecución en vivo</h3>
+                    <p>Sesión de cocina con pasos listos y timers a la cuenta atrás, en paralelo cuando toca.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrap"><i class="fas fa-box-open"></i></div>
+                    <h3>Packs</h3>
+                    <p>Instalas recetas y alimentos. Se quedan en tu biblioteca. El catálogo oficial no se duplica.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrap"><i class="fas fa-utensils"></i></div>
+                    <h3>Diario de ingesta</h3>
+                    <p>Snapshot de kcal y macros hacia la cuenta JNOB. Cook no inventa otro diario.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon-wrap"><i class="fas fa-user-lock"></i></div>
+                    <h3>Una cuenta</h3>
+                    <p>Entras con JNOB, no con otra app. Fit y Cook son productos; la identidad es compartida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">Cómo funciona</span>
+                <h2>Tres pasos, como en Fit</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card reveal">
+                    <div class="step-number">1</div>
+                    <h3>Arma la despensa</h3>
+                    <p>Usa el catálogo, instala un pack o añade lo tuyo. El alimento es el vocabulario.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">2</div>
+                    <h3>Escribe o instala la receta</h3>
+                    <p>Pasos, timers y raciones. Lo que importas se queda; no es un enlace que caduca.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">3</div>
+                    <h3>Cocina la sesión</h3>
+                    <p>Arranca, marca pasos listos, deja que los timers corran a la vez. Luego, al diario si quieres.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="roadmap" id="producto">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">Producto</span>
+                <h2>Motor en marcha, tienda todavía no</h2>
+                <p>Cook ya cocina contra la cuenta JNOB. La web pública y Android llegan después de Fit.</p>
+            </div>
+            <div class="roadmap-grid">
+                <div class="roadmap-column reveal">
+                    <h3><i class="fas fa-check-circle"></i> Ya en el motor</h3>
+                    <ul class="roadmap-list">
+                        <li><i class="fas fa-check"></i> Cuenta JNOB (login, planes COOK)</li>
+                        <li><i class="fas fa-check"></i> Alimentos, recetas y packs YAML</li>
+                        <li><i class="fas fa-check"></i> Sesión con timers en paralelo</li>
+                        <li><i class="fas fa-check"></i> Snapshot al diario de Account</li>
+                        <li><i class="fas fa-check"></i> Cliente web (beta interna)</li>
+                    </ul>
+                </div>
+                <div class="roadmap-column upcoming reveal">
+                    <h3><i class="fas fa-clock"></i> Siguiente</h3>
+                    <ul class="roadmap-list">
+                        <li><i class="fas fa-circle"></i> Google en el cliente Cook</li>
+                        <li><i class="fas fa-circle"></i> Android Compose (no Views de Fit)</li>
+                        <li><i class="fas fa-circle"></i> Web pública para cocinar</li>
+                        <li><i class="fas fa-circle"></i> Marketplace de packs</li>
+                        <li><i class="fas fa-circle"></i> Ficha de tienda</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="download-section">
+        <div class="container">
+            <div class="download-inner">
+                <div class="download-header reveal">
+                    <div class="download-available-badge soon-badge">
+                        <span class="live-dot"></span>
+                        Misma cuenta · producto en construcción
+                    </div>
+                    <h2>Una cuenta JNOB. <span class="gradient-text">Dos motores.</span></h2>
+                    <p>Hoy puedes entrenar con Fit. Cook usa esa misma identidad cuando abra la puerta pública.</p>
+                </div>
+                <div class="download-card reveal coming-card">
+                    <div class="download-info">
+                        <h3>JNOB Cook</h3>
+                        <p class="coming-copy">No hay APK todavía. El motor ya existe; la descarga pública se publica aquí, en este mismo sitio, cuando el cliente esté listo.</p>
+                    </div>
+                    <div class="download-btn-group">
+                        <a href="index.html#descarga" class="btn-secondary">
+                            <span>Mientras, descarga Fit</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">FAQ</span>
+                <h2>Preguntas frecuentes</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>¿Cook es otra cuenta?</span>
+                        <div class="faq-icon"><i class="fas fa-plus"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Entras con la cuenta JNOB. Fit y Cook son productos; el login, el cuerpo y el diario viven en la cuenta.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>¿Es un recetario?</span>
+                        <div class="faq-icon"><i class="fas fa-plus"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. El alimento es vocabulario. La receta se ejecuta: pasos, timers, porciones. Lo que instalas se queda.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>¿Cuándo se puede descargar?</span>
+                        <div class="faq-icon"><i class="fas fa-plus"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Cuando el cliente web y Android estén listos para beta. Esta página es la puerta de Cook en jnobfit.online.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>¿Por qué negro y violeta?</span>
+                        <div class="faq-icon"><i class="fas fa-plus"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Fit ya ocupa el oro. Cook es el otro motor: cocina de noche, timer, precisión. Misma casa, otra piel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ecosystem">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">Ecosistema</span>
+                <h2>Dos webs. Un solo JNOB.</h2>
+            </div>
+            <div class="ecosystem-grid">
+                <a class="ecosystem-card" href="index.html">
+                    <img src="logos/logo-circle.svg" alt="">
+                    <div>
+                        <h3>JNOB Fit</h3>
+                        <p>Motor de entrenamiento. Beta Android disponible.</p>
+                    </div>
+                </a>
+                <a class="ecosystem-card is-here" href="cook.html" aria-current="page">
+                    <img src="logos/cook/logo-circle.svg" alt="">
+                    <div>
+                        <h3>JNOB Cook</h3>
+                        <p>Motor de cocina. En desarrollo.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2>El alimento se queda. <span class="gradient-text">La receta se ejecuta.</span></h2>
+                <p>Cook se publica en esta misma web. Hasta entonces, una cuenta JNOB ya te sirve para Fit.</p>
+                <a href="index.html#descarga" class="btn-primary large">
+                    <span>Abrir JNOB Fit</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="logos/cook/logo-circle.svg" alt="JNOB Cook">
+                    </div>
+                    <p>Motor de cocina del ecosistema JNOB. El alimento se queda. La receta se ejecuta.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Cook</h4>
+                        <ul>
+                            <li><a href="#features">Funciones</a></li>
+                            <li><a href="#producto">Producto</a></li>
+                            <li><a href="#faq">Preguntas</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Fit</h4>
+                        <ul>
+                            <li><a href="index.html">JNOB Fit</a></li>
+                            <li><a href="index.html#descarga">Descargar Beta</a></li>
+                            <li><a href="versiones.html">Versiones</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="privacidad.html">Privacidad</a></li>
+                            <li><a href="terminos.html">Términos</a></li>
+                            <li><a href="eliminar-cuenta.html">Eliminar cuenta</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 JNOB. Fit y Cook son productos de la misma casa.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="js/consent.js"></script>
+</body>
+
+</html>

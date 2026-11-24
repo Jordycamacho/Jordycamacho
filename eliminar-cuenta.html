@@ -1,13 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJVPL00EDV"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-WJVPL00EDV');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Cómo eliminar tu cuenta y datos personales en JNOB FIT (app Android).">
@@ -115,6 +108,10 @@
             <a href="index.html" class="logo">
                 <img src="logos/logo-with-icon.svg" alt="JNOB FIT">
             </a>
+            <div class="product-switch" aria-label="Productos JNOB">
+                <a href="index.html">Fit</a>
+                <a href="cook.html">Cook</a>
+            </div>
             <a href="index.html#descarga" class="nav-cta">
                 <span>Descargar</span>
                 <i class="fas fa-download"></i>
@@ -151,7 +148,7 @@
                         </ol>
                         <div class="legal-highlight">
                             <i class="fas fa-check-circle"></i>
-                            Al confirmar, tu cuenta se desactiva en nuestros servidores (<code>api.jnobfit.online</code>) y se cierra la sesión en el dispositivo.
+                            Al confirmar, borramos de la base en uso el perfil, los entrenos, las rutinas, el cuerpo y el feedback. La fila de la cuenta se queda sin nombre, correo ni contraseña. La sesión del dispositivo se cierra.
                         </div>
                         <p style="margin-top: var(--space-md);">Si no puedes iniciar sesión en la app, reinstálala o recupera el acceso (email/contraseña o Google) y elimina la cuenta desde Perfil. No hay un formulario web ni un canal de correo dedicado para borrar la cuenta.</p>
                     </div>
@@ -160,14 +157,16 @@
                         <h2><i class="fas fa-database"></i> Qué datos se eliminan</h2>
                         <p>Al eliminar tu cuenta, borramos o anonimizamos, según corresponda:</p>
                         <ul>
-                            <li>Datos de cuenta: email, nombre, credenciales de acceso.</li>
-                            <li>Rutinas, ejercicios personalizados, plantillas y configuraciones.</li>
-                            <li>Historial de entrenamientos (workouts) y métricas asociadas a tu usuario.</li>
-                            <li>Preferencias de perfil y consentimientos guardados en el servidor.</li>
+                            <li>Datos de cuenta: email, nombre y credenciales. La fila queda sin esos datos para no romper referencias internas.</li>
+                            <li>Rutinas, ejercicios privados sin otros usos, plantillas y configuraciones.</li>
+                            <li>Historial de entrenamientos, marcas, objetivos y métricas asociadas a tu usuario.</li>
+                            <li>Peso, medidas, composición, agua, objetivos de cuerpo y la referencia de las fotos.</li>
+                            <li>Feedback que enviaste y preferencias guardadas en el servidor.</li>
                         </ul>
                         <p><strong>Datos que pueden conservarse temporalmente:</strong></p>
                         <ul>
-                            <li>Copias de seguridad cifradas del servidor (hasta 30 días, con fines de recuperación ante desastres).</li>
+                            <li>Copias de seguridad del servidor, hasta 30 días. Después se rotan. No se puede borrar a una sola persona dentro de esa copia, ni recuperar la cuenta desde ella.</li>
+                            <li>El archivo de una foto de cuerpo, si estaba fuera de la base: se borra la referencia y no el archivo del almacén.</li>
                             <li>Registros técnicos o de auditoría agregados/anonimizados que no permitan identificarte.</li>
                             <li>Datos de diagnóstico en Firebase (Google) según sus plazos de retención, si activaste la telemetría opcional. Puedes revocarla antes de eliminar la cuenta en Perfil → Telemetría.</li>
                         </ul>
@@ -235,5 +234,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="js/consent.js"></script>
 </body>
 </html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="googlebot" content="noindex, nofollow">
+    <meta http-equiv="Cache-Control" content="no-store">
+    <title>JNOB Fit — lab · familia 19</title>
+    <link rel="icon" type="image/svg+xml" href="logos/favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="lab.css?v=fititem">
+    <style>
+      button.fit-19, button.fit-k.edit, button.fit-k.cancel, button.fit-k.delete {
+        box-sizing: border-box !important;
+        height: 40px !important;
+        padding: 0 16px !important;
+        background: transparent !important;
+        border-radius: 10px !important;
+        font: 500 13px/1 system-ui, Roboto, sans-serif !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+      button.fit-19, button.fit-k.edit {
+        border: 1px solid #78703f !important;
+        border-bottom: 4px solid #4a4528 !important;
+        color: #78703f !important;
+      }
+      button.fit-k.cancel {
+        border: 1px solid #666666 !important;
+        border-bottom: 4px solid #3a3a3a !important;
+        color: #666666 !important;
+      }
+      button.fit-k.delete {
+        border: 1px solid #e41d1d !important;
+        border-bottom: 4px solid #8b1212 !important;
+        color: #e41d1d !important;
+      }
+    </style>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="lab-body">
+    <div class="lab-wrap">
+        <p class="lab-kicker">Interno · familia 19 · oro / gris / rojo · sin relleno</p>
+        <h1>Laboratorio de marca</h1>
+        <p class="lab-lead">
+            Inventario de lo que ya existe en la landing, los logos y los botones de la app.
+            No es una propuesta nueva. Lo que se ve mal se anota aquí y se cambia después.
+        </p>
+        <p class="lab-note">
+            Ruta: <code>/lab</code>. No enlazar desde index, footer ni Play.
+            Agente: regla <code>.cursor/rules/jnob-fit-ui.mdc</code>.
+            Logos sueltos: <code>logos/logo-system.html</code>.
+        </p>
+
+        <section class="lab-section" id="propuesta">
+            <h2>Primario 19 (elegido)</h2>
+            <p class="lab-meta">
+                Toda la fila: misma pieza 19 (40 px, radio 10, borde + canto 3D, sin relleno).
+                Oro <code>#78703F</code>, Cancelar gris <code>#666</code>, Eliminar <code>#E41D1D</code>.
+                App: <code>GoldButton</code>, <code>FitCancelButton</code>, <code>FitDeleteButton</code>.
+            </p>
+
+            <div class="lab-compare">
+                <div class="lab-phone prop">
+                    <h3>Familia 19</h3>
+                    <div class="lab-card-app">
+                        <div class="lbl">Peso</div>
+                        <div class="val">97,9 kg</div>
+                        <div class="sub">Última lectura</div>
+                        <button type="button" class="fit-19 wide">Registrar peso</button>
+                        <div class="lab-btn-row" style="margin-top:10px">
+                            <button type="button" class="fit-19" style="flex:1">Añadir vaso</button>
+                            <button type="button" class="fit-k edit">Otra</button>
+                        </div>
+                    </div>
+                    <div class="lab-btn-row" style="margin-top:14px;flex-wrap:wrap">
+                        <button type="button" class="fit-19">Guardar</button>
+                        <button type="button" class="fit-k edit">Editar</button>
+                        <button type="button" class="fit-k cancel">Cancelar</button>
+                        <button type="button" class="fit-k delete">Eliminar</button>
+                        <button type="button" class="fit-19" disabled>No disponible</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lab-section" id="items">
+            <h2>Items (lista)</h2>
+            <p class="lab-meta">
+                Card <code>#1E1E1E</code>, radio 14, borde 1 px <code>#2A2A2A</code>, sin sombra.
+                Título 16/700 blanco. Meta 13 <code>#B3B3B3</code>. Kicker 11/700 oro.
+                App: <code>FitItem</code> / <code>FitItem.List</code>, <code>FitItem.Title</code>, <code>FitItem.Meta</code>, <code>FitItem.Kicker</code>.
+                No pintar radio ni stroke en el layout.
+            </p>
+            <div class="lab-compare">
+                <div class="lab-phone prop">
+                    <h3>Fila de lista</h3>
+                    <article class="fit-item">
+                        <div class="fit-item-title">Empuje</div>
+                        <div class="fit-item-meta">4 días · 12 ejercicios</div>
+                        <div class="lab-btn-row" style="margin-top:12px">
+                            <button type="button" class="fit-19" style="flex:1">Iniciar</button>
+                            <button type="button" class="fit-k edit">Editar</button>
+                        </div>
+                    </article>
+                    <article class="fit-item" style="margin-top:8px">
+                        <div class="fit-item-kicker">Parámetro</div>
+                        <div class="fit-item-title">Repeticiones</div>
+                        <div class="fit-item-meta">Personal · entero</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="lab-section" id="tokens">
+            <h2>Colores (tal cual están)</h2>
+            <p class="lab-meta">Hay tres paletas. No unificar en este corte.</p>
+
+            <h3 class="lab-kicker">Logos / README de marca</h3>
+            <div class="lab-grid">
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#BCA95B"></div>
+                    <figcaption><strong>JNOB Gold</strong><span>#BCA95B</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#737B86"></div>
+                    <figcaption><strong>Product Gray</strong><span>#737B86</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#0A0A0A"></div>
+                    <figcaption><strong>Fondo logo</strong><span>#0A0A0A</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#FFFFFF;border-bottom-color:#ccc"></div>
+                    <figcaption><strong>Fondo claro</strong><span>#FFFFFF</span></figcaption>
+                </figure>
+            </div>
+
+            <h3 class="lab-kicker" style="margin-top:1.5rem">Landing <code>styles.css</code></h3>
+            <div class="lab-grid">
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#78703F"></div>
+                    <figcaption><strong>--gold</strong><span>#78703F</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#B8860B"></div>
+                    <figcaption><strong>--gold-light</strong><span>#B8860B</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#121212"></div>
+                    <figcaption><strong>--black</strong><span>#121212</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#1E1E1E"></div>
+                    <figcaption><strong>--surface</strong><span>#1E1E1E</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#333333"></div>
+                    <figcaption><strong>--divider</strong><span>#333333</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#B3B3B3"></div>
+                    <figcaption><strong>--gray-300</strong><span>#B3B3B3</span></figcaption>
+                </figure>
+            </div>
+
+            <h3 class="lab-kicker" style="margin-top:1.5rem">App <code>colors.xml</code></h3>
+            <div class="lab-grid">
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#78703F"></div>
+                    <figcaption><strong>gold_primary</strong><span>#78703F</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#C8B560"></div>
+                    <figcaption><strong>gold_bright</strong><span>#C8B560</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#B8860B"></div>
+                    <figcaption><strong>gold_secondary</strong><span>#B8860B</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#FFD700"></div>
+                    <figcaption><strong>text_gold</strong><span>#FFD700</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#0D0D0D"></div>
+                    <figcaption><strong>workout_background</strong><span>#0D0D0D</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#FFB74D"></div>
+                    <figcaption><strong>special_block</strong><span>#FFB74D</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#C45C4A"></div>
+                    <figcaption><strong>anatomy_overload</strong><span>#C45C4A</span></figcaption>
+                </figure>
+                <figure class="lab-swatch">
+                    <div class="lab-swatch-chip" style="background:#8B6CFF"></div>
+                    <figcaption><strong>Cook (no Fit)</strong><span>#8B6CFF</span></figcaption>
+                </figure>
+            </div>
+            <p class="lab-conflict">Conflicto a resolver después: marca <code>#BCA95B</code>, botones <code>#78703F</code>, texto app <code>#FFD700</code>. Tipografías landing: Syne (títulos/botones) y DM Sans (cuerpo). La app usa el tema Material, no estas fuentes.</p>
+        </section>
+
+        <section class="lab-section" id="logos">
+            <h2>Logos (archivos reales)</h2>
+            <p class="lab-meta">Los que usa la web. El resto de variaciones está en <a href="logos/logo-system.html">logo-system.html</a>.</p>
+            <div class="lab-logos">
+                <div class="lab-logo-card">
+                    <img src="logos/logo.svg" alt="logo horizontal">
+                    <p>logo.svg — navbar / emails</p>
+                </div>
+                <div class="lab-logo-card">
+                    <img src="logos/logo-with-icon.svg" alt="logo con icono">
+                    <p>logo-with-icon.svg — landing</p>
+                </div>
+                <div class="lab-logo-card">
+                    <img src="logos/logo-circle.svg" alt="logo círculo">
+                    <p>logo-circle.svg — footer</p>
+                </div>
+                <div class="lab-logo-card icon">
+                    <img src="logos/logo-app-icon.svg" alt="icono app">
+                    <p>logo-app-icon.svg — icono</p>
+                </div>
+                <div class="lab-logo-card">
+                    <img src="logos/favicon.svg" alt="favicon">
+                    <p>favicon.svg</p>
+                </div>
+                <div class="lab-logo-card light">
+                    <img src="logos/jnob-fit-logo1-light.svg" alt="logo fondo claro">
+                    <p>jnob-fit-logo1-light.svg</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="lab-section" id="botones-web">
+            <h2>Botones de la landing</h2>
+            <p class="lab-meta">Clases vivas de <code>styles.css</code>. Hover incluido.</p>
+
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>btn-primary</h3>
+                    <p>Acción principal. Oro <code>#78703F</code>, texto negro, radio 1rem, Syne 700. Hover <code>#B8860B</code>.</p>
+                    <a class="btn-primary" href="#botones-web">Descargar APK</a>
+                </div>
+                <div class="lab-spec">
+                    <h3>btn-primary.large</h3>
+                    <p>Misma pieza, más padding.</p>
+                    <a class="btn-primary large" href="#botones-web">Empezar</a>
+                </div>
+            </div>
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>btn-secondary</h3>
+                    <p>Transparente, borde <code>#333</code>, texto blanco. Hover borde oro.</p>
+                    <a class="btn-secondary" href="#botones-web">Ver funciones</a>
+                </div>
+                <div class="lab-spec">
+                    <h3>nav-cta</h3>
+                    <p>CTA del navbar. Más compacto que primary.</p>
+                    <a class="nav-cta" href="#botones-web"><span>Descargar Beta</span></a>
+                </div>
+            </div>
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>btn-download</h3>
+                    <p>Bloque de descarga. Igual de color que primary, padding distinto.</p>
+                    <a class="btn-download" href="#botones-web"><i class="fas fa-download download-icon"></i> Android APK</a>
+                </div>
+                <div class="lab-spec">
+                    <h3>btn-download-small</h3>
+                    <p>Lista de versiones. Radio 0.5rem.</p>
+                    <a class="btn-download-small" href="#botones-web">1.7.3</a>
+                </div>
+            </div>
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>Deshabilitado</h3>
+                    <p>La landing no tiene estilo disabled propio. Solo opacidad del laboratorio.</p>
+                    <button class="btn-primary" type="button" disabled>No disponible</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="lab-section" id="botones-app">
+            <h2>Botones de la app (drawables)</h2>
+            <p class="lab-meta">Muestras CSS con el hex del XML. Radio 12 dp en el primario; el secondary sigue en 4 dp.</p>
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>button_gold_background</h3>
+                    <p><code>#78703F</code> · 12 dp</p>
+                    <span class="and-btn and-gold">Guardar</span>
+                </div>
+                <div class="lab-spec">
+                    <h3>bg_button_gold_rounded</h3>
+                    <p>Pressed <code>#B8860B</code></p>
+                    <span class="and-btn and-gold-round">Continuar</span>
+                </div>
+                <div class="lab-spec">
+                    <h3>bg_button_gold_small</h3>
+                    <p>Radio 8 dp</p>
+                    <span class="and-btn and-gold-small">Añadir</span>
+                </div>
+            </div>
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>button_outline_gold</h3>
+                    <p>1 dp · 12 dp</p>
+                    <span class="and-btn and-outline">Cancelar</span>
+                </div>
+                <div class="lab-spec">
+                    <h3>button_edit_background</h3>
+                    <p>Outline 8 dp</p>
+                    <span class="and-btn and-edit">Editar</span>
+                </div>
+                <div class="lab-spec">
+                    <h3>button_secondary_background</h3>
+                    <p><code>#B8860B</code> · 4 dp</p>
+                    <span class="and-btn and-secondary">Secundario</span>
+                </div>
+            </div>
+            <div class="lab-row">
+                <div class="lab-spec">
+                    <h3>button_delete_background</h3>
+                    <p>Rojo <code>#E41D1D</code> · 8 dp</p>
+                    <span class="and-btn and-delete">Eliminar</span>
+                </div>
+                <div class="lab-spec">
+                    <h3>bg_circle_button_gold_filled</h3>
+                    <p>FAB / icono</p>
+                    <span class="and-btn and-circle">+</span>
+                </div>
+                <div class="lab-spec">
+                    <h3>bg_circle_button</h3>
+                    <p>Oro 10 % sobre <code>#FFD700</code></p>
+                    <span class="and-btn and-circle-ghost">i</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="lab-section" id="menu">
+            <h2>Menú (landing)</h2>
+            <p class="lab-meta">Navbar real, sin posición fija, para ver Fit/Cook, links y CTA.</p>
+            <div class="lab-nav-frame">
+                <nav class="navbar">
+                    <div class="nav-container">
+                        <a href="#menu" class="logo">
+                            <img src="logos/logo-with-icon.svg" alt="JNOB FIT">
+                        </a>
+                        <div class="product-switch" aria-label="Productos JNOB">
+                            <a href="#menu" class="is-active">Fit</a>
+                            <a href="#menu">Cook</a>
+                        </div>
+                        <div class="nav-links">
+                            <a href="#menu">Funciones</a>
+                            <a href="#menu">Descargar</a>
+                            <a href="#menu">Versiones</a>
+                            <a href="#menu">FAQ</a>
+                        </div>
+                        <a href="#menu" class="nav-cta"><span>Descargar Beta</span></a>
+                    </div>
+                </nav>
+            </div>
+        </section>
+
+        <section class="lab-section" id="pagina">
+            <h2>Página: fondos y cards</h2>
+            <p class="lab-meta">Tokens de la landing. El workout de la app es más negro.</p>
+            <div class="lab-surfaces">
+                <div class="lab-surface" style="background:#121212">Página #121212</div>
+                <div class="lab-surface" style="background:#1A1A1A">Franja #1A1A1A</div>
+                <div class="lab-surface" style="background:#1E1E1E">Card #1E1E1E</div>
+                <div class="lab-surface" style="background:#0D0D0D">Workout app #0D0D0D</div>
+            </div>
+            <div class="features-grid" style="margin-top:1.5rem">
+                <article class="feature-card">
+                    <div class="feature-icon-wrap"><i class="fas fa-dumbbell"></i></div>
+                    <h3>Card de funciones</h3>
+                    <p>Superficie, borde #333, radio 1.5rem. Hover borde oro suave.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon-wrap"><i class="fas fa-chart-line"></i></div>
+                    <h3>Título Syne</h3>
+                    <p>Cuerpo DM Sans #B3B3B3, 0.875rem.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon-wrap"><i class="fas fa-bolt"></i></div>
+                    <h3>Icono en oro muted</h3>
+                    <p>40×40, radio 0.5rem, icono #B8860B.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="lab-section" id="reglas">
+            <h2>Reglas congeladas (hasta que las cambies aquí)</h2>
+            <ul class="lab-rules">
+                <li>Fit es oscuro. Cook es violeta <code>#8B6CFF</code>. No mezclar.</li>
+                <li>No inventar un cuarto botón. Copiar una pieza de esta página o no existe.</li>
+                <li>No usar purple_500, teal ni azul Material de la plantilla.</li>
+                <li>Confirmaciones en la app: FitBottomSheet, no un AlertDialog nuevo.</li>
+                <li>Texto de producto en español, frases cortas. Sin copy de «viaje fitness».</li>
+                <li>Logo JNOB no se recolorea, no se rota, no se le pone sombra.</li>
+                <li>Esta página no se enlaza en la homepage.</li>
+            </ul>
+        </section>
+    </div>
+</body>
+
+</html>

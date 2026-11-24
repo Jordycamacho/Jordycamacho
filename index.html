@@ -2,13 +2,6 @@
 <html lang="es">
 
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJVPL00EDV"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-WJVPL00EDV');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
@@ -28,6 +21,10 @@
             <a href="index.html" class="logo">
                 <img src="logos/logo-with-icon.svg" alt="JNOB FIT">
             </a>
+            <div class="product-switch" aria-label="Productos JNOB">
+                <a href="index.html" class="is-active" aria-current="page">Fit</a>
+                <a href="cook.html">Cook</a>
+            </div>
             <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
                 <i class="fas fa-bars"></i>
             </button>
@@ -454,6 +451,31 @@
         </div>
     </section>
 
+    <section class="ecosystem">
+        <div class="container">
+            <div class="section-header centered reveal">
+                <span class="section-label">Ecosistema</span>
+                <h2>Dos webs. Un solo JNOB.</h2>
+            </div>
+            <div class="ecosystem-grid">
+                <a class="ecosystem-card is-here" href="index.html" aria-current="page">
+                    <img src="logos/logo-circle.svg" alt="">
+                    <div>
+                        <h3>JNOB Fit</h3>
+                        <p>Motor de entrenamiento. Beta Android disponible.</p>
+                    </div>
+                </a>
+                <a class="ecosystem-card" href="cook.html">
+                    <img src="logos/cook/logo-circle.svg" alt="">
+                    <div>
+                        <h3>JNOB Cook</h3>
+                        <p>Motor de cocina. El alimento se queda. La receta se ejecuta.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -470,7 +492,7 @@
                             <li><a href="#features">Funciones</a></li>
                             <li><a href="#descarga">Descargar Beta</a></li>
                             <li><a href="versiones.html">Versiones</a></li>
-                            <li><a href="#faq">Preguntas</a></li>
+                            <li><a href="cook.html">JNOB Cook</a></li>
                         </ul>
                     </div>
                     <div class="footer-column">
@@ -496,6 +518,7 @@
         </div>
     </footer>
 
+    <script src="js/consent.js"></script>
     <script src="js/releases.js"></script>
     <script src="script.js"></script>
 </body>

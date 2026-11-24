@@ -56,8 +56,10 @@ Para productos futuros de JNOB (Cook, Studie, etc.):
 4. Mantén la misma estructura visual
 
 Ejemplo:
-- JNOB (dorado) + COOK (naranja/rojo)
-- JNOB (dorado) + STUDIE (azul)
+- JNOB (dorado) + FIT (gris)
+- JNOB (dorado) + COOK (violeta `#8B6CFF`)
+
+Logos de Cook: `logos/cook/` (favicon, app icon, lockup, versión clara).
 
 ## 💡 Reglas de Marca
 

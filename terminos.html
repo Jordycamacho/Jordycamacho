@@ -1,13 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJVPL00EDV"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-WJVPL00EDV');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Términos y Condiciones de uso de JNOB FIT. Reglas del programa beta y uso de la plataforma.">
@@ -146,6 +139,10 @@
             <a href="index.html" class="logo">
                 <img src="logos/logo-with-icon.svg" alt="JNOB FIT">
             </a>
+            <div class="product-switch" aria-label="Productos JNOB">
+                <a href="index.html">Fit</a>
+                <a href="cook.html">Cook</a>
+            </div>
             <a href="index.html#descarga" class="nav-cta">
                 <span>Descargar Beta</span>
                 <i class="fas fa-download"></i>
@@ -197,7 +194,7 @@
                         <p>Para usar la app necesitas crear una cuenta. Puedes registrarte con <strong>email y contraseña</strong> o con <strong>Google</strong> (OAuth).</p>
                         <p>Al registrarte declaras:</p>
                         <ul>
-                            <li>Ser mayor de <strong>14 años</strong> (o contar con autorización parental).</li>
+                            <li>Tener al menos <strong>14 años</strong>. El registro lo pide. No hay un alta con autorización de padre o madre.</li>
                             <li>Proporcionar información veraz y mantenerla actualizada.</li>
                             <li>Aceptar la <a href="privacidad.html" style="color: var(--gold);">Política de Privacidad</a>.</li>
                             <li>Ser responsable de la confidencialidad de tus credenciales.</li>
@@ -209,7 +206,7 @@
                     <div class="legal-section">
                         <h2><i class="fas fa-chart-line"></i> 5. Telemetría y Analítica</h2>
                         <p>La app ofrece telemetría y diagnósticos <strong>opcionales</strong> (Firebase Analytics, Crashlytics y eventos en nuestro servidor). Solo se activan si das tu consentimiento al registrarte o desde <strong>Perfil</strong>. Puedes revocarlo en cualquier momento. Detalle en la <a href="privacidad.html" style="color: var(--gold);">Política de Privacidad</a>.</p>
-                        <p>La web jnobfit.online utiliza <strong>Google Analytics</strong> para medir visitas.</p>
+                        <p>La web jnobfit.online mide visitas con <strong>Google Analytics</strong> solo si aceptas el aviso de cookies.</p>
                     </div>
 
                     <div class="legal-section">
@@ -323,5 +320,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="js/consent.js"></script>
 </body>
 </html>
