@@ -1,11 +1,5 @@
 const RELEASES_JSON = 'data/releases.json';
 
-function formatBytes(bytes) {
-  if (!bytes || bytes <= 0) return '—';
-  if (bytes < 1024 * 1024) return `${Math.round(bytes / 1024)} KB`;
-  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
-}
-
 function formatDate(isoDate) {
   if (!isoDate) return '—';
   const date = new Date(isoDate);
@@ -46,29 +40,10 @@ function renderDownloadSection(data) {
     el.textContent = formatShortDate(latest.date);
   });
 
-  const sizeEls = document.querySelectorAll('[data-release-size]');
-  sizeEls.forEach((el) => {
-    el.textContent = formatBytes(latest.sizeBytes);
-  });
-
   const androidEls = document.querySelectorAll('[data-release-android]');
   androidEls.forEach((el) => {
     el.textContent = `${latest.minAndroid}+`;
   });
-
-  const downloadBtn = document.getElementById('download-btn');
-  if (downloadBtn) {
-    downloadBtn.href = latest.apk;
-    downloadBtn.addEventListener('click', () => {
-      trackEvent('apk_download', { version: `${latest.version}-beta` });
-    });
-  }
-
-  const footerApkLink = document.getElementById('footer-apk-link');
-  if (footerApkLink) {
-    footerApkLink.href = latest.apk;
-    footerApkLink.textContent = `Android — Beta v${latest.version}`;
-  }
 
   const footerVersion = document.getElementById('footer-version');
   if (footerVersion) {
@@ -113,29 +88,15 @@ function renderReleasesPage(data) {
             </div>
             <div class="release-meta">
               <span><i class="fas fa-calendar"></i> ${formatDate(release.date)}</span>
-              <span><i class="fas fa-weight-hanging"></i> ${formatBytes(release.sizeBytes)}</span>
               <span><i class="fab fa-android"></i> Android ${release.minAndroid}+</span>
             </div>
           </div>
           <div class="release-card-body">
             <ul class="release-changelog">${changelogHtml}</ul>
-            <a href="${release.apk}" class="btn-download-small" download
-               data-version="${release.version}">
-              <i class="fas fa-download"></i> Descargar APK
-            </a>
           </div>
         </article>`;
     })
     .join('');
-
-  container.querySelectorAll('.btn-download-small').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      trackEvent('apk_download', {
-        version: `${btn.dataset.version}-beta`,
-        page: 'versiones',
-      });
-    });
-  });
 }
 
 function escapeHtml(text) {

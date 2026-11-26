@@ -3,3 +3,5 @@
 /eliminar-cuenta   /eliminar-cuenta.html   200
 /cook              /cook.html              200
 /lab               /lab.html               200
+/downloads/*.apk   /index.html             404!
+/*.apk             /index.html             404!
